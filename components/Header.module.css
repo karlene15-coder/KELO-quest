@@ -1,0 +1,127 @@
+.header {
+  background: linear-gradient(135deg, #1565C0 0%, #1E88E5 40%, #26C6DA 100%);
+  position: relative;
+  overflow: hidden;
+}
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+.inner {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* LEFT */
+.left {
+  flex: 0 0 340px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.logoText {
+  font-family: 'Fredoka One', cursive;
+  font-size: 52px;
+  line-height: 1;
+  letter-spacing: 2px;
+  filter: drop-shadow(3px 3px 0 rgba(0,0,0,0.3));
+}
+.logoSub {
+  background: var(--navy);
+  color: #fff;
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  width: fit-content;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+.tagline { color: #E3F2FD; font-size: 14px; font-weight: 700; }
+.pills   { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.pill {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 20px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* CHARS */
+.chars {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 10px 0 0;
+  min-height: 200px;
+}
+.charsRow { display: flex; align-items: flex-end; gap: 16px; padding: 0 20px; }
+.char     { display: flex; flex-direction: column; align-items: center; }
+.speech {
+  background: #fff;
+  border-radius: 12px 12px 12px 4px;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--navy);
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+.charBody {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  animation: float 3s ease-in-out infinite;
+  width: 70px;
+  height: 70px;
+}
+.kelo   .charBody { width: 90px; height: 90px; background: linear-gradient(135deg,#1565C0,#42A5F5); font-size: 60px; }
+.lexi   .charBody { background: linear-gradient(135deg,#E53935,#EF5350); }
+.turtle .charBody { background: linear-gradient(135deg,#2E7D32,#66BB6A); }
+.flash  .charBody { width: 65px; height: 65px; background: linear-gradient(135deg,#F57F17,#FFCA28); }
+
+/* RIGHT */
+.right {
+  flex: 0 0 220px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  border-left: 1px solid rgba(255,255,255,0.2);
+  padding: 16px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sideTitle {
+  font-family: 'Fredoka One', cursive;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 6px;
+}
+.featItem  { display: flex; align-items: center; gap: 10px; }
+.featIcon  {
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; flex-shrink: 0; color: #fff; font-weight: 900;
+}
+.featTitle { color: #fff; font-size: 12px; font-weight: 800; }
+.featDesc  { color: rgba(255,255,255,0.75); font-size: 10px; }

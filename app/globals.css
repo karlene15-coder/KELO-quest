@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Fredoka+One&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --blue: #1E88E5; --blue-dark: #1565C0; --blue-light: #E3F2FD;
+  --yellow: #FFC107; --yellow-dark: #F57F17;
+  --red: #E53935; --green: #4CAF50; --green-dark: #2E7D32;
+  --purple: #7E57C2; --purple-dark: #512DA8; --purple-light: #EDE7F6;
+  --orange: #FF7043; --teal: #00ACC1;
+  --bg: #F0F4FF; --card: #fff; --navy: #1A237E;
+  --shadow: 0 4px 16px rgba(30,60,180,0.12);
+  --shadow-sm: 0 2px 8px rgba(30,60,180,0.08);
+  --r: 16px; --r-sm: 10px;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── Confetti ───────────────────────────────────────── */
+.conf-piece {
+  position: fixed;
+  width: 10px; height: 10px;
+  border-radius: 2px;
+  animation: fall 2.5s ease-in forwards;
+  pointer-events: none;
+  z-index: 2000;
+}
+
+/* ── Animations ─────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.06); }
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+@keyframes fall {
+  0%   { opacity: 1; top: -20px; }
+  100% { opacity: 0; top: 110vh; transform: rotate(720deg); }
+}
+@keyframes levelup {
+  0%   { transform: scale(0); opacity: 0; }
+  50%  { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes spin-prog {
+  from { stroke-dashoffset: 80; }
+  to   { stroke-dashoffset: -220; }
+}
